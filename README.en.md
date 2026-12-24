@@ -13,6 +13,10 @@ Suhayl (سهيل) is the Arabic name of Canopus, the star that the Bedouin of th
 | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | ![Next prayer, course of the sun and times of the day](docs/captures/heures-jour.png) | ![The same screen before dawn, in indigo and gold](docs/captures/heures-nuit.png) | ![Compass that tells how many degrees to turn](docs/captures/qibla.png) | ![Mosques around, on a radar and in a list](docs/captures/mosquees.png) | ![City search and cities to save before leaving](docs/captures/voyage.png) |
 
+## Demo
+
+**[Open Suhayl](https://suhayl-app.pages.dev)** (in French), then “Add to home screen” to use it offline.
+
 ## The problem
 
 When travelling, people need the time of the prayer, the direction of Mecca and a mosque, often without a connection.

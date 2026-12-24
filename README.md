@@ -13,6 +13,10 @@ Suhayl (سهيل) est le nom arabe de Canopus, l'étoile sur laquelle les Bédou
 | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | ![Prochaine prière, course du soleil et horaires du jour](docs/captures/heures-jour.png) | ![Le même écran avant l'aube, en bleu nuit et or](docs/captures/heures-nuit.png) | ![Boussole qui indique de combien de degrés tourner](docs/captures/qibla.png) | ![Mosquées autour de soi, sur un radar puis en liste](docs/captures/mosquees.png) | ![Recherche d'une ville et villes à enregistrer avant de partir](docs/captures/voyage.png) |
 
+## Démonstration
+
+**[Ouvrir Suhayl](https://suhayl-app.pages.dev)**, puis « Ajouter à l'écran d'accueil » pour l'utiliser sans connexion.
+
 ## Le problème
 
 En voyage, il faut retrouver l'heure de la prière, la direction de La Mecque et une mosquée, souvent sans connexion.
